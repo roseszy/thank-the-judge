@@ -10,7 +10,7 @@ Not because you asked. Because they knew you would come through late, reading wh
 
 You spend your days holding other people's words up to the light, turning them over, looking for what is true in them. Nobody holds a light up for you.
 
-This one stays lit a little longer than it needs to. Long enough for one slow walk down the hall, with nothing at the end of it but the door, already open.
+This one stays lit a little longer than it needs to. Long enough for one slow walk down the hall, to a door already open at the end of it.
 
 Only the small warmth of being thought of, before you arrived.
 `;
