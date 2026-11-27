@@ -8,8 +8,6 @@ const TEXT = `Somewhere, someone left a light on for you.
 
 Not because you asked. Because they knew you would come through late, reading when the rest of the house is dark, and they wanted the hallway to feel less empty.
 
-That is what this is. A light left on.
-
 You spend your days holding other people's words up to the light, turning them over, looking for what is true in them. Nobody holds a light up for you.
 
 This one stays lit a little longer than it needs to. Long enough for one slow walk down the hall, with nothing at the end of it but the door, already open.
